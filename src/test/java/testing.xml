@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="com.hotel.tests.RoomDetailsTest"/>
+
+            <class name="com.hotel.tests.ContactFormTest"/>
+
+            <class name="com.hotel.tests.FormValidationTest"/>
+
+            <class name="com.hotel.tests.MessageFormTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
